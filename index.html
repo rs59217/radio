@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio Recorder Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="dashboard">
+
+    <div class="header">
+
+        <div>
+            <h1>
+                <i class="fa-solid fa-radio"></i>
+                Radio Recorder Pro
+            </h1>
+
+            <p>
+                Grabación continua de emisoras online 24/7
+            </p>
+        </div>
+
+        <div class="status-box">
+            <span class="dot"></span>
+            Sistema Online
+        </div>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+
+            <h2>
+                <i class="fa-solid fa-tower-broadcast"></i>
+                Nueva Emisora
+            </h2>
+
+            <div class="form-group">
+                <label>Nombre</label>
+                <input id="name" type="text" placeholder="Ej: Radio Caracas">
+            </div>
+
+            <div class="form-group">
+                <label>URL Streaming</label>
+                <input id="url" type="text"
+                    placeholder="https://stream.ejemplo.com/live">
+            </div>
+
+            <div class="buttons">
+
+                <button class="btn-start" onclick="startRecording()">
+                    <i class="fa-solid fa-circle-play"></i>
+                    Iniciar
+                </button>
+
+                <button class="btn-stop" onclick="stopRecording()">
+                    <i class="fa-solid fa-circle-stop"></i>
+                    Detener
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="card stats">
+
+            <div class="stat">
+
+                <div>
+                    <h3 id="activeCount">0</h3>
+                    <p>Emisoras Activas</p>
+                </div>
+
+                <i class="fa-solid fa-signal"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>
+            <i class="fa-solid fa-wave-square"></i>
+            Grabaciones Activas
+        </h2>
+
+        <div id="active" class="list"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>
+            <i class="fa-solid fa-folder-open"></i>
+            Archivos Grabados
+        </h2>
+
+        <div id="files" class="list"></div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
